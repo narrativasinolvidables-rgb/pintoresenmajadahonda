@@ -1,0 +1,61 @@
+/* Estilos de pintoresenmajadahonda.es */
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;font-size:17px;line-height:1.6;color:#1f2933;background:#fff;padding-bottom:64px}
+img{max-width:100%;height:auto;display:block;border-radius:12px;background:#eef2f6}
+a{color:#0b5c8a}
+h1,h2,h3{line-height:1.25;color:#102a43}
+h1{font-size:2.1rem;margin:.4em 0}
+h2{font-size:1.55rem;margin:2em 0 .6em}
+h3{font-size:1.15rem;margin:1.2em 0 .3em}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+.top{border-bottom:1px solid #e4e7eb;background:#fff;position:sticky;top:0;z-index:10}
+.top-in{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+.logo{font-weight:800;font-size:1.15rem;color:#102a43;text-decoration:none;margin:0}
+.logo span{color:#e8743b}
+.btn{display:inline-block;background:#e8743b;color:#fff;text-decoration:none;font-weight:700;padding:12px 20px;border-radius:8px;border:0;font-size:1rem;cursor:pointer}
+.btn:hover{background:#cf5f28}
+.btn-alt{background:#102a43}
+.btn-alt:hover{background:#243b53}
+.btn-small{padding:8px 12px;font-size:.85rem;white-space:nowrap}
+.top .logo{font-size:1rem}
+.ctas{display:flex;flex-wrap:wrap;gap:10px;margin:1.2em 0}
+.hero{background:#f5f7fa;padding:30px 0 40px}
+.hero-in{display:grid;gap:28px;align-items:center}
+.lead{font-size:1.12rem}
+.grid{display:grid;gap:18px}
+.card{position:relative;border:1px solid #e4e7eb;border-radius:12px;padding:22px;transition:box-shadow .2s}
+.card:hover{box-shadow:0 6px 20px rgba(16,42,67,.1)}
+.card h3{margin-top:.6em}
+.card h3 a{color:#102a43;text-decoration:none}
+.card h3 a::after{content:"";position:absolute;inset:0}
+.card p{margin:.3em 0 .8em}
+.more{color:#e8743b;font-weight:700}
+.icon{fill:none;stroke:#e8743b;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.steps li,.checks li{margin:.4em 0}
+.checks{list-style:none;padding:0}
+.checks li::before{content:"✓ ";color:#2f8f46;font-weight:800}
+.form-box{background:#f5f7fa;border-radius:12px;padding:10px 22px 22px;margin-top:2.5em}
+form{display:grid;gap:12px;max-width:560px}
+label{display:grid;gap:4px;font-weight:600}
+input,textarea{font:inherit;padding:10px 12px;border:1px solid #cbd2d9;border-radius:8px;width:100%}
+.page img{margin:1.5em 0}
+.crumbs{font-size:.9rem;margin-top:18px;color:#52606d}
+.foot{background:#102a43;color:#d9e2ec;margin-top:60px;padding:30px 0 10px}
+.foot a{color:#fff}
+.foot .logo{color:#fff}
+.foot-in{display:grid;gap:20px}
+.foot ul{padding-left:18px;margin:.3em 0}
+.copy{font-size:.85rem;color:#9fb3c8}
+.bar{position:fixed;bottom:0;left:0;right:0;display:grid;grid-template-columns:1fr 1fr;z-index:20}
+.bar a{text-align:center;padding:16px;color:#fff;font-weight:800;text-decoration:none;background:#25a35a}
+.bar a+a{background:#e8743b}
+@media(min-width:760px){
+ body{padding-bottom:0}
+ .bar{display:none}
+ .top .logo{font-size:1.15rem}
+ h1{font-size:2.6rem}
+ .hero-in{grid-template-columns:1.1fr 1fr}
+ .grid{grid-template-columns:repeat(3,1fr)}
+ .foot-in{grid-template-columns:1fr 1fr}
+}

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pintoresenmajadahonda.es/sitemap.xml
